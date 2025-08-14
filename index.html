@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juxtapose Image Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/juxtapose/1.1.6/css/juxtapose.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            overflow-x: auto;
+        }
+        
+        .juxtapose {
+            width: 1440px;
+            height: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Custom styling for the slider */
+        .jx-slider {
+            background-color: #fff;
+            border: 2px solid #ddd;
+        }
+        
+        .jx-handle {
+            background-color: #2196F3;
+            border: 2px solid #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        
+        .jx-control {
+            background-color: #2196F3;
+        }
+        
+        .jx-controller .jx-arrow {
+            border-color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <div class="juxtapose" 
+         data-startingposition="50"
+         data-showlabels="true"
+         data-showkeyboard="true"
+         data-animate="true">
+        <img src="https://drive.google.com/uc?export=view&id=1PWVJJPSu-PqWDQY5_ZEcn2TM6rUKEx9B" 
+             data-label="Before" 
+             alt="First Image" />
+        <img src="https://drive.google.com/uc?export=view&id=1Nbl5j-hJDMXQJ8ydGRZDTh5wQfOsMRdS" 
+             data-label="After" 
+             alt="Second Image" />
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/juxtapose/1.1.6/js/juxtapose.min.js"></script>
+</body>
+</html>
